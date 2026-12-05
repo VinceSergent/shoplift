@@ -41,3 +41,5 @@ footer a{color:#555}
 .scatter{display:flex;flex-wrap:wrap;align-items:flex-start;padding:8px max(3vw,16px) 80px;min-height:calc(100svh - 140px)}
 .scatter .shot{width:var(--w,40%);margin-top:var(--mt,0);margin-left:var(--ml,0)}
 @media(max-width:760px){.scatter{flex-direction:column;align-items:center;gap:48px}.scatter .shot{width:min(560px,100%);margin:0}}
+.stack{display:flex;flex-direction:column;align-items:center;gap:56px;padding:16px max(3vw,16px) 96px}
+.stack .shot{width:min(560px,92%)}
