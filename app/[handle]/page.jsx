@@ -21,8 +21,8 @@ export default async function ProductPage({ params }) {
       <img src={p.image} alt={p.alt} />
       <div className="info">
         <div><h1>{p.title}</h1><div className="muted">{p.price}</div></div>
-        <div className="muted">{p.color} · {p.size}</div>
-        <AddToCart />
+        <div className="muted">{p.color}</div>
+        <AddToCart handle={p.handle} sizes={p.sizes} />
         <p style={{ margin: 0, color: '#555' }}>{p.description}</p>
         <p style={{ margin: 0, color: '#999' }}>Mockup: price is a placeholder, checkout not connected yet.</p>
       </div>
