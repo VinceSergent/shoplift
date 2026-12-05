@@ -16,7 +16,7 @@ export default function Paper() {
     let html = '';
     for (let i = 0; i < 5; i++) {
       const h = pick(heads), q = 1 + Math.floor(r() * 3);
-      let items = row(q + ' x RONIN SKULLY / RED', (45 * q).toFixed(2));
+      let items = row(q + ' x RONIN SKULLY / ' + pick(['RED', 'BLUE']), (45 * q).toFixed(2));
       const e = pick(extras); items += row(e[0], e[1]);
       if (r() < 0.5) { const e2 = pick(extras); if (e2 !== e) items += row(e2[0], e2[1]); }
       const smear = r() < 0.3 ? ' style="text-shadow:3px 0 3px rgba(0,0,0,.35)"' : '';
